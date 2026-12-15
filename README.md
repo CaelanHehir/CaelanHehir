@@ -2,6 +2,8 @@
 
 **Software Engineer** (Systems, Backend & AI Infrastructure)
 
+42 student building concurrent backend services in **Go**, low-level systems in **C**, and deterministic AI tooling in **Python**, including Docker-sandboxed MCP coding agents, custom retrieval engines, and logit-level constrained decoding.
+
 
 ### Projects
 
