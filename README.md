@@ -1,26 +1,28 @@
 ## Hi, I'm Caelan 👋
 
-<table>
+
+### Projects
+
+<table width="100%">
   <tr>
-    <td>
-      <img src="https://streak-stats.demolab.com/?user=CaelanHehir&theme=radical" />
+    <td width="50%">
+      <a href="https://github.com/CaelanHehir/simple-agent"><img width="100%" alt="simple-agent" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-agent&theme=radical&cache_seconds=1800" /></a>
     </td>
-    <td valign="top">
-      <img width="420" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CaelanHehir&layout=compact&theme=radical&langs_count=4" />
+    <td width="50%">
+      <a href="https://github.com/CaelanHehir/simple-RAG"><img width="100%" alt="simple-RAG" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-RAG&theme=radical&cache_seconds=1800" /></a>
     </td>
   </tr>
 </table>
 
+### Stats
 
-## Projects
-
-<table>
+<table width="100%">
   <tr>
-    <td>
-      <a href="https://github.com/CaelanHehir/simple-agent"><img alt="simple-agent" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-agent&theme=radical&cache_seconds=1800" /></a>
+    <td width="50%">
+      <img width="100%" src="https://streak-stats.demolab.com/?user=CaelanHehir&theme=radical" />
     </td>
-    <td>
-      <a href="https://github.com/CaelanHehir/simple-RAG"><img alt="simple-RAG" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-RAG&theme=radical&cache_seconds=1800" /></a>
+    <td width="50%" valign="top">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CaelanHehir&layout=compact&theme=radical&langs_count=4&card_width=355" />
     </td>
   </tr>
 </table>
