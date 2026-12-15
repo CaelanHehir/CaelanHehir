@@ -11,13 +11,16 @@
   </tr>
 </table>
 
+
+## Projects
+
 <table>
   <tr>
     <td>
-      <a href="https://github.com/CaelanHehir/simple-RAG"><img alt="simple-RAG" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-RAG&theme=radical&cache_seconds=1800" /></a>
+      <a href="https://github.com/CaelanHehir/simple-agent"><img alt="simple-agent" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-agent&theme=radical&cache_seconds=1800" /></a>
     </td>
     <td>
-      <a href="https://github.com/CaelanHehir/simple-agent"><img alt="simple-agent" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-agent&theme=radical&cache_seconds=1800" /></a>
+      <a href="https://github.com/CaelanHehir/simple-RAG"><img alt="simple-RAG" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-RAG&theme=radical&cache_seconds=1800" /></a>
     </td>
   </tr>
 </table>
