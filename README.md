@@ -9,11 +9,14 @@
 
 <table width="100%">
   <tr>
-    <td width="50%">
+    <td width="33%">
       <a href="https://github.com/CaelanHehir/simple-agent"><img width="100%" alt="simple-agent" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-agent&theme=radical&cache_seconds=1800" /></a>
     </td>
-    <td width="50%">
+    <td width="33%">
       <a href="https://github.com/CaelanHehir/simple-RAG"><img width="100%" alt="simple-RAG" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-RAG&theme=radical&cache_seconds=1800" /></a>
+    </td>
+    <td width="33%">
+      <a href="https://github.com/CaelanHehir/simple-decoder"><img width="100%" alt="simple-decoder" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-decoder&theme=radical&cache_seconds=1800" /></a>
     </td>
   </tr>
 </table>
