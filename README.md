@@ -1,4 +1,6 @@
-## Hi, I'm Caelan 👋
+## Caelan Hehir
+
+**Software Engineer** (Systems, Backend & AI Infrastructure)
 
 
 ### Projects
@@ -13,6 +15,7 @@
     </td>
   </tr>
 </table>
+
 
 ### Stats
 
