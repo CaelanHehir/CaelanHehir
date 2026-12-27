@@ -32,7 +32,7 @@
 <table width="100%">
   <tr>
     <td width="50%">
-      <img width="100%" src="https://streak-stats.demolab.com/?user=CaelanHehir&theme=radical&v=2" />
+      <img width="100%" src="https://streak-stats.demolab.com/?user=CaelanHehir&theme=radical />
     </td>
     <td width="50%" valign="top">
       <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CaelanHehir&layout=compact&theme=radical&langs_count=4&card_width=355&hide=css,html" />
