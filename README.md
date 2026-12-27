@@ -21,7 +21,7 @@
       <a href="https://github.com/CaelanHehir/simple-decoder"><img width="100%" alt="simple-decoder" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=simple-decoder&theme=radical" /></a>
     </td>
     <td width="50%">
-      <a href="https://github.com/CaelanHehir/Data-Crash"><img width="100%" alt="Data-Crash" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=Data-Crash&theme=radical" /></a>
+      <a href="https://github.com/CaelanHehir/go-mud"><img width="100%" alt="go-mud" src="https://github-stats-extended.vercel.app/api/pin/?username=CaelanHehir&repo=go-mud&theme=radical" /></a>
     </td>
   </tr>
 </table>
@@ -32,10 +32,10 @@
 <table width="100%">
   <tr>
     <td width="50%">
-      <img width="100%" src="https://streak-stats.demolab.com/?user=CaelanHehir&theme=radical" />
+      <img width="100%" src="https://streak-stats.demolab.com/?user=CaelanHehir&theme=radical&v=2" />
     </td>
     <td width="50%" valign="top">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CaelanHehir&layout=compact&theme=radical&langs_count=4&card_width=355" />
+      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=CaelanHehir&layout=compact&theme=radical&langs_count=4&card_width=355&hide=css,html" />
     </td>
   </tr>
 </table>
